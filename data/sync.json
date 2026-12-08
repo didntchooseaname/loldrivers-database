@@ -1,10 +1,10 @@
 {
   "upstream": {
     "repository": "magicsword-io/LOLDrivers",
-    "commit": "ef19d4c10047af428a18ef65407f0eef9a80875a",
-    "committed_at": "2026-10-27T00:41:28Z",
-    "message": "Validate catalog indicators and generated detection policies"
+    "commit": "326d8d1ea287d699b0fb4d15f9819d80194988d8",
+    "committed_at": "2026-12-07T22:23:24Z",
+    "message": "Verify and catalog the Warlock K7RKScan and Panda variants (#524)"
   },
-  "synced_at": "2026-11-02T07:30:42Z",
-  "samples": 2430
+  "synced_at": "2026-12-08T02:10:28Z",
+  "samples": 2415
 }
