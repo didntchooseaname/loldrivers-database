@@ -1,10 +1,10 @@
 {
   "upstream": {
     "repository": "magicsword-io/LOLDrivers",
-    "commit": "326d8d1ea287d699b0fb4d15f9819d80194988d8",
-    "committed_at": "2026-12-07T22:23:24Z",
-    "message": "Verify and catalog the Warlock K7RKScan and Panda variants (#524)"
+    "commit": "fb9bbc97c73603028e1f2d66c6c0d14b05947c5a",
+    "committed_at": "2026-12-14T18:18:06Z",
+    "message": "Add exact raw SHA-256 for the reported nvoclock.sys variant (#525)"
   },
-  "synced_at": "2026-12-08T02:10:28Z",
-  "samples": 2415
+  "synced_at": "2026-12-15T14:00:25Z",
+  "samples": 2417
 }
