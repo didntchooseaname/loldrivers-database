@@ -1,10 +1,10 @@
 {
   "upstream": {
     "repository": "magicsword-io/LOLDrivers",
-    "commit": "fb9bbc97c73603028e1f2d66c6c0d14b05947c5a",
-    "committed_at": "2026-12-14T18:18:06Z",
-    "message": "Add exact raw SHA-256 for the reported nvoclock.sys variant (#525)"
+    "commit": "0375e06f574c49d2c8ff45092aae12e7dddfb830",
+    "committed_at": "2026-12-16T17:24:04Z",
+    "message": "Cite Symantec SystemKiller on the KslD entry"
   },
-  "synced_at": "2026-12-15T14:00:25Z",
+  "synced_at": "2026-12-18T05:30:08Z",
   "samples": 2417
 }
